@@ -1,0 +1,68 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Resume container */
+.resume-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.dark .resume-card {
+  background: #1e1e1e;
+  box-shadow: none;
+}
+
+/* Section spacing */
+.section {
+  margin-bottom: 25px;
+}
+
+/* Headings */
+.section h4 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Skills */
+.skill-badge {
+  display: inline-block;
+  background: #e9ecef;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin: 5px 6px 5px 0;
+  font-size: 13px;
+}
+
+.dark .skill-badge {
+  background: #333;
+  color: #fff;
+}
+
+/* Edit form */
+.edit-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.dark .edit-card {
+  background: #1e1e1e;
+}
+
+/* Inputs */
+input, textarea {
+  border-radius: 8px !important;
+}
+
+/* Header */
+.header-bar {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
